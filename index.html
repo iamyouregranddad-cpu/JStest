@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Js tests</title>
+<link rel="shortcut icon" href="<link rel="shortcut icon" href="https://userpicture10.smartschool.be/User/Userimage/hashimage/hash/6385_cd0b393a-a9e6-4ad1-8b5a-4029ae2dfa7c/plain/1/res/48" type="image/x-icon">
+</head>
+
+<body>
+<div class="chem">
+<p class="kaasa" id="hour"></p>
+<p class="kasa">:</p>
+<p class="kaas" id="dem"></p>
+<p class="kasa">:</p>
+<p class="kas" id="chz"></p>
+</div>
+<div class="write">
+<input class="ohio" id="in01" type="text" placeholder="Write Cheese">
+
+<p id="demo">No cheese :(</p>
+</div>
+<form onsubmit="checkName(event)">
+  <input type="text" id="fname" placeholder="First name">
+  <input type="text" id="lname" placeholder="Last name">
+  <input type="submit" value="Submit">
+</form>
+
+<p id="ok"></p>
+
+<div class="dropdown">
+  <button type="button" onclick="toggleDropdown()">Select options</button>
+
+  <div class="menu" id="menu">
+    <label><input type="checkbox" value="1"> I use HTML</label>
+    <label><input type="checkbox" value="2"> I use CSS</label>
+    <label><input type="checkbox" value="3"> I use Java</label>
+    <label><input type="checkbox" value="4"> I use Python</label>
+  </div>
+</div>
+
+<script>
+function toggleDropdown() {
+  document.getElementById("menu").classList.toggle("show");
+}
+</script>
+
+<script>
+function checkName(event) {
+  event.preventDefault();
+
+  let fname = document.getElementById("fname").value;
+  let lname = document.getElementById("lname").value;
+
+  document.getElementById("ok").innerHTML =
+    "Hello " + fname + " " + lname + " " + "what would u like to do?";
+}
+</script>
+
+<script>
+const in01 = document.getElementById("in01");
+
+// Let in01 listen for keydown
+in01.addEventListener("keydown", function (event) {
+// If event.code was "Cheese", then display text
+  if (event.code === "Enter") {
+    document.getElementById("demo").innerHTML = "CHEESE!";}
+if (event.code === "Backspace") {
+    document.getElementById("demo").innerHTML = "No cheese :(";}
+
+});
+</script>
+
+<script>
+if d.getSeconds (30>){ System.out.println("second")}
+</script>
+
+<script>
+function displayDate() {
+  document.getElementById("dem").innerHTML = Date();
+}
+</script>
+
+<script>
+const b = new Date();
+b.toDateString();
+document.getElementById("dem").innerHTML = b.getMinutes();
+</script>
+
+<script>
+const d = new Date();
+d.toDateString();
+document.getElementById("chz").innerHTML = d.getSeconds();
+</script>
+
+<script>
+const e = new Date();
+b.toDateString();
+document.getElementById("hour").innerHTML = e.getHours();
+</script>
+
+<script>
+document.getElementById("id").innerHTML = "Hello world";
+</script>
+
+<style>
+.kaas {
+font-size: 50px;
+margin-top: 10px;
+margin-right: 1px;
+margin-left: 4px;}
+
+.write {
+width: auto;
+height: auto;
+overflow: hidden;
+background-color: none;}
+
+.ohio:hover {
+cursor: pointer;}
+
+.kas {
+font-size: 50px;
+margin-top: 10px;
+margin-left: 1px;}
+
+.kasa {
+font-size: 45px;
+margin-top: 10px;
+margin-left: 4px;
+margin-right: 4px;}
+
+.kaasa {
+font-size: 50px;
+margin-top: 10px;
+margin-left: 10px;
+margin-right: 1px;}
+
+.chem {
+width: auto;
+height: 75px;
+display: flex;
+background-color: none;
+overflow: hidden;}
+
+.fneem {
+width: 200px;
+height: 50px;}
+
+.nfneem {
+width: 100px;
+height: 50px;}
+
+body {
+overflow: hidden;}
+
+.dropdown {
+  position: relative;
+  display: inline-block;
+width: 200px;
+height: auto;
+}
+
+.menu {
+  display: none;
+  position: absolute;
+  background: white;
+  border: 1px solid #ccc;
+  padding: 8px;
+}
+
+.menu label {
+  display: block;
+width: auto;
+height: auto;
+}
+
+.show {
+  display: block;
+width: auto;
+height: auto;
+}
+</style>
+
+</body>
+</html>
